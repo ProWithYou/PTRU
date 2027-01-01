@@ -1,0 +1,10 @@
+*.sqlite
+*.sqlite-*
+colors.json
+sheets.json
+extra-links.json
+overview.png
+*.xlsx
+__pycache__/
+.DS_Store
+.env
